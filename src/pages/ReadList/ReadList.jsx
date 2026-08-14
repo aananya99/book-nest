@@ -59,6 +59,7 @@ const ReadList = () => {
 
   return (
     <div>
+      <title>Book Nest - Listed books</title>
       <details className="dropdown mb-2">
         <summary className="btn m-1">Sort By : {sort ? sort : ""} </summary>
         <ul className="menu dropdown-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">

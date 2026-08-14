@@ -5,6 +5,7 @@ import { Link } from "react-router";
 const About = () => {
   return (
     <div className="flex flex-col justify-center items-center mt-5 p-2">
+      <title>Book Nest- About</title>
       <h2 className="text-lg ">
         <span className="text-BlackForest font-semibold text-xl">
           {" "}

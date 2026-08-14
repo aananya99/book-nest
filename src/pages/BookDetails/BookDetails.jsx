@@ -35,6 +35,7 @@ const BookDetails = () => {
   };
   return (
     <div className="hero bg-base-200 min-h-screen">
+      <title>{bookName}</title>
       <ToastContainer />
       <div className="hero-content flex-col-reverse md:flex-row-reverse">
         <div className="flex-1 space-y-2">
