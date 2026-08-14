@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-brightFern: #38a700;
+  --color-green: #0b6b18;
+  --color-BlackForest: #293f14;
+  --color-gray: #4a5565;
+  --color-background: #f0fdf4;
+}
